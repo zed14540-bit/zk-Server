@@ -1,0 +1,45 @@
+{
+  "version": "17.12",
+  "notes": "Repost can now open NST Browser profiles on PC - choose ZK Hub or NST Browser in the Repost popup. Android is a version update only.",
+  "dl_sync": "1.0",
+  "android": {
+    "file": "ZK-Downloader-v17.12.apk",
+    "url": "https://github.com/zed14540-bit/zk-Server/releases/download/v17.12/ZK-Downloader-v17.12.apk",
+    "size": 32098818,
+    "sha256": "7a12962b958679374b4241e616176e85a29f84ca88621db1f0bb7b5f28d183b0"
+  },
+  "windows": {
+    "file": "ZK-Downloader-Windows-v17.12.exe",
+    "url": "/update/ZK-Downloader-Windows-v17.12.exe",
+    "size": 8550400,
+    "sha256": "5a6c95a9dc334dfa2c506104e0b2036103c6bd318d0dd476fa085675054be4ac"
+  },
+  "apps": {
+    "downloader": {
+      "version": "17.12",
+      "notes": "Repost can now open NST Browser profiles on PC - choose ZK Hub or NST Browser in the Repost popup. Android is a version update only.",
+      "android": {
+        "file": "ZK-Downloader-v17.12.apk",
+        "url": "https://github.com/zed14540-bit/zk-Server/releases/download/v17.12/ZK-Downloader-v17.12.apk",
+        "size": 32098818,
+        "sha256": "7a12962b958679374b4241e616176e85a29f84ca88621db1f0bb7b5f28d183b0"
+      },
+      "windows": {
+        "file": "ZK-Downloader-Windows-v17.12.exe",
+        "url": "/update/ZK-Downloader-Windows-v17.12.exe",
+        "size": 8550400,
+        "sha256": "5a6c95a9dc334dfa2c506104e0b2036103c6bd318d0dd476fa085675054be4ac"
+      }
+    },
+    "hub": {
+      "version": "3.13",
+      "notes": "ZK Hub current release.",
+      "windows": {
+        "file": "ZK-Hub-Windows-v3.13.exe",
+        "url": "/update/ZK-Hub-Windows-v3.13.exe",
+        "size": 11284992,
+        "sha256": "f320ea676f99dd63c0c6f4e43d9b20b84e1942cec7cf7b675f6e64ec79a4325d"
+      }
+    }
+  }
+}
