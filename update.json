@@ -1,0 +1,45 @@
+{
+  "version": "17.14",
+  "notes": "PC: Silence cut (remove silent parts, Soft/Normal/Strong) + Voice clean (background noise remove, volume even) in Settings + Downloads card; both ON = one pass. New copy made, original kept unless Replace ticked. Android: version update + Silence Cut/Voice Clean menu info (PC features).",
+  "dl_sync": "1.0",
+  "android": {
+    "file": "ZK-Downloader-v17.14.apk",
+    "url": "https://github.com/zed14540-bit/zk-Server/releases/download/v17.14/ZK-Downloader-v17.14.apk",
+    "size": 32102914,
+    "sha256": "b4bb33123c23d23206d7740e480b3030921ff720e15b2f7ee2fc5ddd10b62017"
+  },
+  "windows": {
+    "file": "ZK-Downloader-Windows-v17.14.exe",
+    "url": "/update/ZK-Downloader-Windows-v17.14.exe",
+    "size": 8660480,
+    "sha256": "13a15c0f56485d8676e4878e69d75e233f25b6b2b8bf9c55dc92aeed2460760c"
+  },
+  "apps": {
+    "downloader": {
+      "version": "17.14",
+      "notes": "PC: Silence cut (remove silent parts, Soft/Normal/Strong) + Voice clean (background noise remove, volume even) in Settings + Downloads card; both ON = one pass. New copy made, original kept unless Replace ticked. Android: version update + Silence Cut/Voice Clean menu info (PC features).",
+      "android": {
+        "file": "ZK-Downloader-v17.14.apk",
+        "url": "https://github.com/zed14540-bit/zk-Server/releases/download/v17.14/ZK-Downloader-v17.14.apk",
+        "size": 32102914,
+        "sha256": "b4bb33123c23d23206d7740e480b3030921ff720e15b2f7ee2fc5ddd10b62017"
+      },
+      "windows": {
+        "file": "ZK-Downloader-Windows-v17.14.exe",
+        "url": "/update/ZK-Downloader-Windows-v17.14.exe",
+        "size": 8660480,
+        "sha256": "13a15c0f56485d8676e4878e69d75e233f25b6b2b8bf9c55dc92aeed2460760c"
+      }
+    },
+    "hub": {
+      "version": "3.14",
+      "notes": "ZK Hub current release.",
+      "windows": {
+        "file": "ZK-Hub-Windows-v3.14.exe",
+        "url": "/update/ZK-Hub-Windows-v3.14.exe",
+        "size": 11341824,
+        "sha256": "732246f740fbac3aaab32e5d8fd49590caade87013fcab5c51a944b4fe9942fd"
+      }
+    }
+  }
+}
